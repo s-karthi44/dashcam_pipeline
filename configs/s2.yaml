@@ -1,0 +1,10 @@
+# Scenario S2: Moving / creeping dashcam (enable after S1 is stable)
+scenario: s2
+
+ego_motion:
+  enabled: true
+  method: lucas_kanade_affine
+
+tracking:
+  type: bytetrack
+  short_track_threshold: 5

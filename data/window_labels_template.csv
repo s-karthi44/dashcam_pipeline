@@ -1,0 +1,4 @@
+track_id,start_frame,end_frame,label,primitives,nearest_vehicle_id,annotator_id,notes
+1,0,119,normal,approach,10,ann_1,Person walking straight past parked car #10
+2,120,299,suspicious_associated,"approach;prolonged_stay;repeated_approach_retreat",10,ann_1,Staged repeated approach and loitering near car #10
+3,310,420,hard_negative,"approach;stopping_near_vehicle;retreat",10,ann_1,Bending down searching for dropped item near car #10

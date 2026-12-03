@@ -1,0 +1,9 @@
+# Scenario S1: Parked / static dashcam (primary target)
+scenario: s1
+
+ego_motion:
+  enabled: false
+
+tracking:
+  type: bytetrack
+  short_track_threshold: 5

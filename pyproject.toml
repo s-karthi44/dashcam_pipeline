@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dashcam-suspicious-behaviour"
+version = "0.1.0"
+description = "Modular dashcam low-light enhancement, tracking, and suspicious behaviour risk analysis prototype."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8.3",
+    "opencv-python>=4.8",
+    "numpy",
+    "pandas",
+    "lap",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+ml = [
+    "scikit-learn",
+    "xgboost",
+    "lightgbm",
+    "pyarrow",
+]
+ui = [
+    "streamlit",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

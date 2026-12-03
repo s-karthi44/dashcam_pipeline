@@ -1,0 +1,46 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data, videos, annotations, and generated outputs
+data/raw/
+data/interim/
+data/processed/
+data/annotations/
+outputs/
+*.mp4
+*.MP4
+*.avi
+*.AVI
+*.mov
+*.MOV
+*.mkv
+*.MKV
+*.parquet
+
+# Model weights & checkpoints
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/**/*.engine
+models/**/*.pkl
+models/**/*.joblib
+*.pt
+*.pth
+
+# Notebooks checkpoints & OS/IDE files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

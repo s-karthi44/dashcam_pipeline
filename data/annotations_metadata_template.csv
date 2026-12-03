@@ -1,0 +1,9 @@
+video_filename,scenario,session_id,location_id,actor_ids,lighting,behaviour_category,duration_sec,fps,camera_angle,consent_signed,notes
+2026_05_21_204453_00.MP4,S2_moving,sess_00,loc_road_01,public_road,night_lit,continuous_normal,60,20,front_dashcam,na,Moving dashcam behind bus (S2 ego-motion test clip)
+s1_sess01_loc01_normal_01.mp4,S1_static,sess_01,loc_parking_a,actor_01,night_lit,normal,45,30,parked_front_dashcam,yes,Example: actor walking past parked car
+s1_sess01_loc01_susp_01.mp4,S1_static,sess_01,loc_parking_a,actor_01,night_lit,suspicious_associated,50,30,parked_front_dashcam,yes,Example: repeated approach/retreat and looking around parked car
+s1_sess02_loc02_hardneg_01.mp4,S1_static,sess_02,loc_street_b,actor_02,day,hard_negative,40,30,parked_front_dashcam,yes,Example: actor bending down near car looking for dropped keys
+
+
+
+

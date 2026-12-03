@@ -1,0 +1,46 @@
+scenario: s1
+
+video:
+  stride: 1
+  max_frames: null
+  save_video: true
+
+enhancement:
+  mode: classical_fast
+  learned_checkpoint: null
+  learned_fallback: true
+
+detection:
+  weights: models/detector/yolov8n.pt
+  confidence: 0.25
+  image_size: 960
+  classes: [0, 1, 2, 3, 5, 7]
+  device: null
+
+tracking:
+  type: bytetrack
+  short_track_threshold: 5
+
+ego_motion:
+  enabled: false
+
+pose:
+  enabled: true
+  weights: models/pose/yolov8n-pose.pt
+  confidence: 0.25
+  image_size: 960
+  min_box_height: 80
+  min_box_width: 24
+  min_keypoint_confidence: 0.40
+
+behaviour:
+  window_size: 30
+  window_stride: 10
+  sampling_rate: 1
+  min_window_frames: 10
+
+risk:
+  alert_threshold: 60
+  clear_threshold: 40
+  consecutive_high: 3
+  consecutive_low: 5

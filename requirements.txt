@@ -1,0 +1,8 @@
+ultralytics>=8.3
+opencv-python>=4.8
+numpy
+pandas
+pyarrow
+lap
+PyYAML>=6.0
+pytest>=8.0
